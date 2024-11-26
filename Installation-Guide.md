@@ -7,8 +7,7 @@
    - 📦 **Aw-Sync-Suite**: Includes everything in one bundle.
 3. Extract the contents of the selected `.zip` file(s) into your desired directory.
 
-## Deploy **aw-sync-center** (Cloud Setup)
-
+## Deploy **aw-sync-center**
 If you downloaded **Aw-Sync-Suite** or **Aw-Sync-Center**:
 
 1. Navigate to the `aw-sync-center` directory:
