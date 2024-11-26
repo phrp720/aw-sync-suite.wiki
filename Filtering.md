@@ -1,6 +1,6 @@
 This guide explains the rules for configuring filters in the `aw-sync-agent.yaml` file, allowing you to filter data records based on key-value conditions and replace values as specified.
 
-### Filter Overview
+## Filter Overview
 
 The `aw-sync-agent.yaml` file supports three types of filtering, which can be applied individually or mixed for advanced filtering needs:
 
@@ -10,7 +10,7 @@ The `aw-sync-agent.yaml` file supports three types of filtering, which can be ap
 
 These filtering methods can be combined in a single filter, allowing you to replace some fields while dropping others based on the same or different conditions.
 
-### Filter Format
+## Filter Format
 
 ```yaml
 Filters:
@@ -79,7 +79,7 @@ Filters:
 
 ```
 
-### Filter Field Descriptions
+## Filter Field Descriptions
 | Field             | Description                                                                                                                                                                                                                                                                                                                                                                           |
 |-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **filter-name**   | (Optional) Specifies a name for the filter.                                                                                                                                                                                                                                                                                                                                           |
@@ -90,9 +90,9 @@ Filters:
 | **regex_replace** | Specifies key-value pairs for replacement using regex patterns. If the target key-values match, the specified keys in replace will be updated to the new values in the data record. Each entry includes: <br> - **key**: The field name to replace. <br> - **expression**: A regex pattern to match against the field's value. <br> - **value**: The new value for the specified key. |
 | **drop**          | If set to `true`, the record will be dropped if the target conditions are met.                                                                                                                                                                                                                                                                                                        |
 
-### Filter Examples
+## Filter Examples
 
-#### Plain Replace of Data
+### Plain Replace of Data
 
 This filter configuration performs a plain text replacement on data records.
 
@@ -132,7 +132,8 @@ Both conditions must match for the filter to apply.
     - Sets the title field to "Email".
 
 **Outcome**: For records in `"aw-watcher-window"` where `app` starts with "Google" and `title` starts with "mail," this filter changes the `title` field’s value to `"Email"`.
-### Regex Replace of Data
+
+## Regex Replace of Data
 
 This filter configuration performs a partial regex replacement on data records.
 
@@ -170,7 +171,7 @@ Filters:
 - **regex-replace**: When the `target` conditions are met, this section replaces values in the matching record using regex:
     - For the `title` field, if a part of `title` matches the regex `"test.*"`, it will be replaced with `"Email"`.
 
-### Drop of the Record
+## Drop of the Record
 
 This filter configuration drops data records that match specified conditions.
 
