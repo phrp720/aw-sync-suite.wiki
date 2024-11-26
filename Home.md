@@ -18,9 +18,11 @@
 ## 🚀 Getting Started
 
 To get started with **Aw-Sync-Suite**, you'll just  need:  
-1. A running instance of **ActivityWatch** on each device.  
-2. Docker and Docker Compose for deploying the **aw-sync-center** once.  
-3. The **aw-sync-agent** latest release on each device.
+
+1. The latest release of **aw-sync-suite**. 
+2. A running instance of **ActivityWatch** on each device. 
+3. The **aw-sync-agent** service on each device.
+4. Docker and Docker Compose for deploying the **aw-sync-center** once.  
 
 ### Quick Links
 - **[Download the Latest Release](https://github.com/phrp720/aw-sync-suite/releases)**  
