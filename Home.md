@@ -22,7 +22,7 @@ To get started with **Aw-Sync-Suite**, you'll just  need:
 2. Docker and Docker Compose for deploying the **aw-sync-center** once.  
 3. The **aw-sync-agent** latest release on each device.
 
-### Quick Links:
+### Quick Links
 - **[Download the Latest Release](https://github.com/phrp720/aw-sync-suite/releases)**  
 - **[Installation Guide](https://github.com/phrp720/aw-sync-suite?tab=readme-ov-file#-quick-start-guide)**  
 - **[Configuration Options](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-agent#configuration-options)**  
