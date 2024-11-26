@@ -1,4 +1,4 @@
-## Step 1: Download the Latest Release
+## Download the Latest Release
 
 1. Visit the [Releases Page](https://github.com/phrp720/aw-sync-suite/releases/).
 2. Pick the .zip file for your platform:
@@ -7,7 +7,7 @@
    - 📦 **Aw-Sync-Suite**: Includes everything in one bundle.
 3. Extract the contents of the selected `.zip` file(s) into your desired directory.
 
-## Step 2: Deploy **aw-sync-center** (Cloud Setup)
+## Deploy **aw-sync-center** (Cloud Setup)
 
 If you downloaded **Aw-Sync-Suite** or **Aw-Sync-Center**:
 
@@ -26,7 +26,7 @@ This command launches all necessary services for centralized data collection and
 > To secure Prometheus endpoints with Bearer token authentication, follow the instructions [here](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-center#prometheus-with-nginx-secure-setup).
 
 
-## Step 3: Configure and Run **aw-sync-agent**
+## Configure and Run **aw-sync-agent**
 
 If you downloaded **Aw-Sync-Suite** or **Windows/Linux Agent**, follow these steps:
 
@@ -78,7 +78,7 @@ You can run **aw-sync-agent** in one of the following ways:
 > - For detailed configuration options, check [this guide](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-agent#configuration-options).
 
 
-## Step 4: Visualize in Grafana
+## Visualize in Grafana
 
 1. Open Grafana in your browser.
 2. Add Prometheus as a data source.
