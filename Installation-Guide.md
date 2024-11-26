@@ -37,7 +37,7 @@ If you downloaded **Aw-Sync-Suite** or **Windows/Linux Agent**, follow these ste
     - Specify the Prometheus endpoint.
     - Adjust other [settings](https://github.com/phrp720/aw-sync-suite/wiki/Agent-Configuration) and [filters](https://github.com/phrp720/aw-sync-suite/wiki/Data-Filtering) as needed.
 
-### Run the Agent:
+### Run the Agent
 You can run **aw-sync-agent** in one of the following ways:
 
 1. **As an Executable**
