@@ -1,9 +1,6 @@
-
-# Filters
-
 This guide explains the rules for configuring filters in the `aw-sync-agent.yaml` file, allowing you to filter data records based on key-value conditions and replace values as specified.
 
-### Filters Overview
+### Filter Overview
 
 The `aw-sync-agent.yaml` file supports three types of filtering, which can be applied individually or mixed for advanced filtering needs:
 
