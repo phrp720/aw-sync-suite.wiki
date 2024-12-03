@@ -248,7 +248,7 @@ This filter configuration drops data records that match specified conditions.
 
 > [!Note]
 > - Filters can be combined to perform multiple operations on the same data record(plain && regex replacement).
-> - Filters are applied in the order they are defined in the configuration file.
+> - Category Filters take precedence over other filters.
 > - Filters can be disabled by setting the `enabled` field to `false`.
 > - Filters that have the drop field set to `true` will not perform any replacement operations.
 > - Filters that have a category field must not perform any replacement operations otherwise it will be marked as invalid.
