@@ -146,7 +146,7 @@ Both conditions must match for the filter to apply.
     - Sets the title field to "Email".
 
 **Outcome**: For records in `"aw-watcher-window"` where `app` starts with "Google" and `title` starts with "mail," this filter changes the `title` field’s value to `"Email"`.
-### Regex Replace of Data
+#### Regex Replace of Data
 
 This filter configuration performs a partial regex replacement on data records.
 
@@ -184,7 +184,7 @@ Filters:
 - **regex-replace**: When the `target` conditions are met, this section replaces values in the matching record using regex:
     - For the `title` field, if a part of `title` matches the regex `"test.*"`, it will be replaced with `"Email"`.
 
-### Categorizing a Metric
+#### Categorizing a Metric
 
 This filter configuration drops data records that match specified conditions.
 
@@ -219,7 +219,7 @@ Filters:
 > - The category field is optional, but it is recommended to categorize the metrics for better visualization in Grafana Dashboards.
 > - The category field CANNOT be used in combination with other filters at the same time.
 
-### Drop of the Record
+#### Drop of the Record
 
 This filter configuration drops data records that match specified conditions.
 
