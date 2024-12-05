@@ -20,7 +20,7 @@ Flag | Environment Variable | Config Key | Description | Required | Default
 -prometheusUrl | PROMETHEUS_URL | prometheusUrl | URL of the Prometheus server for sending metrics. | ✅ | -
 -prometheusAuth | PROMETHEUS_AUTH | prometheusAuth | Bearer token for Prometheus authentication (useful when secured via NGINX). | ❌ | -
 -cron | CRON | cron | Cron expression to schedule periodic syncs (e.g., */5 * * * * for every 5 minutes). | ❌ | Every 5 minutes
--excludedWatchers | EXCLUDED_WATCHERS | excludedWatchers | List of ActivityWatch watchers to exclude from syncing (use pipe ` | ` for multiple entries in flags or environment variables). | ❌
+-excludedWatchers | EXCLUDED_WATCHERS | excludedWatchers | List of ActivityWatch watchers to exclude from syncing (use pipe ` \| ` for multiple entries in flags or environment variables). | ❌
 -userId | USER_ID | userId | Custom identifier for the user; defaults to the system hostname or a generated ID if unspecified. | ❌ | Hostname or Generated ID
 -includeHostname | INCLUDE_HOSTNAME | includeHostname | When set to true, appends the hostname to the exported metrics for better identification in multi-user environments. | ❌ | false
 
