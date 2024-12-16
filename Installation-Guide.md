@@ -47,7 +47,7 @@ You can run **aw-sync-agent** in one of the following ways:
           ```cmd
           .\aw-sync-agent.exe
           ```
-        - Linux:
+        - Linux/MacOs:
           ```bash
           ./aw-sync-agent
           ```
@@ -69,8 +69,8 @@ You can run **aw-sync-agent** in one of the following ways:
       ```bash
       docker run -v /path/to/aw-sync-agent.yaml:/opt/aw-sync-agent/aw-sync-agent.yaml phrp5/aw-sync-agent:latest
       ```
-      > [!Important]  
-      > Replace `/path/to/aw-sync-agent.yaml` with the actual path to your configuration file.
+> [!Important]  
+> Replace `/path/to/aw-sync-agent.yaml` with the actual path to your configuration file.
 
 > [!Tip]
 > - Find the latest Docker images [here](https://hub.docker.com/r/phrp5/aw-sync-agent/tags).
