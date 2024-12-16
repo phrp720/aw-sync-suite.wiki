@@ -26,8 +26,8 @@ To get started with **Aw-Sync-Suite**, you'll just  need:
 
 ### Quick Links
 - **[Download the Latest Release](https://github.com/phrp720/aw-sync-suite/releases)**  
-- **[Installation Guide](https://github.com/phrp720/aw-sync-suite?tab=readme-ov-file#-quick-start-guide)**  
-- **[Configuration Options](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-agent#configuration-options)**  
+- **[Installation Guide](https://github.com/phrp720/aw-sync-suite/wiki/Installation-Guide)**  
+- **[Configuration Options](https://github.com/phrp720/aw-sync-suite/wiki/Agent-Configuration)**  
 
 ## 🤝 Contributing
 We welcome contributions! Whether it's bug fixes, feature requests, or documentation improvements, feel free to open an issue or pull request.
