@@ -67,7 +67,7 @@ You can run **aw-sync-agent** in one of the following ways:
 3. **As a Docker Container**
     - Use Docker to run the agent in a container:
       ```bash
-      docker run -v /path/to/aw-sync-agent.yaml:/opt/aw-sync-agent/aw-sync-agent.yaml phrp5/aw-sync-agent:latest
+      docker run -v /path/to/aw-sync-agent.yaml:/opt/aw-sync-agent.yaml phrp5/aw-sync-agent:latest
       ```
 > [!Important]  
 > Replace `/path/to/aw-sync-agent.yaml` with the actual path to your configuration file.
