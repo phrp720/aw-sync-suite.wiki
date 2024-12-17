@@ -35,8 +35,8 @@ If you downloaded **Aw-Sync-Suite** or **Windows/Linux Agent**, follow these ste
     - **Windows Agent**: `aw-sync-agent-{version}-windows-86_64/windows`
     - **Linux Agent**: `aw-sync-agent-{version}-linux-86_64/linux`
 2. Open and configure the `aw-sync-agent.yaml` file:
-    - Specify the Prometheus endpoint.
-    - Adjust other [settings](https://github.com/phrp720/aw-sync-suite/wiki/Agent-Configuration) and [filters](https://github.com/phrp720/aw-sync-suite/wiki/Data-Filtering) as needed.
+    - Specify the Prometheus and ActivityWatch endpoints.
+    - Adjust other [settings](https://github.com/phrp720/aw-sync-suite/wiki/Agent-Configuration) and [filters](https://github.com/phrp720/aw-sync-suite/wiki/Data-Filtering) if needed.
 
 ### Run the Agent
 You can run **aw-sync-agent** in one of the following ways:
@@ -47,7 +47,7 @@ You can run **aw-sync-agent** in one of the following ways:
           ```cmd
           .\aw-sync-agent.exe
           ```
-        - Linux/MacOs:
+        - Linux/macOS:
           ```bash
           ./aw-sync-agent
           ```
