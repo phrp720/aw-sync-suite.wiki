@@ -74,7 +74,7 @@ You can run **aw-sync-agent** in one of the following ways:
 
 > [!Tip]
 > - Find the latest Docker images [here](https://hub.docker.com/r/phrp5/aw-sync-agent/tags).
-> - Example Docker Compose setups are available [here](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-agent/docker-examples).
+> - Example Docker Compose setups are available [here](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-agent/examples).
 > - For detailed configuration options, check [this guide](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-agent#configuration-options).
 
 
