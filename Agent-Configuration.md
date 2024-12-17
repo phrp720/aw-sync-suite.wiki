@@ -24,7 +24,7 @@ The table below details all configurable settings, their purpose, and their defa
 | -cron             | CRON                 | cron             | Cron expression to schedule periodic syncs .It conforms to the standard as described by the [Cron wikipedia page](https://en.wikipedia.org/wiki/Cron). | ❌        | Every 5 minutes          |
 | -excludedWatchers | EXCLUDED_WATCHERS    | excludedWatchers | List of ActivityWatch watchers to exclude from syncing (use pipe `\|` for multiple entries in flags or environment variables). | ❌        | -                        |
 | -userId           | USER_ID              | userId           | Custom identifier for the user; defaults to the system hostname or a generated ID if unspecified.                              | ❌        | Hostname or Generated ID |
-| -includeHostname  | INCLUDE_HOSTNAME     | includeHostname  | When set to true, appends the hostname to the exported metrics for better identification in multi-user environments.           | ❌        | false                    |
+| -includeHostname  | INCLUDE_HOSTNAME     | includeHostname  | When set to true, appends the hostname to the exported metrics for better identification in multi-user environments.Otherwise the host value is set to `Unknown` | ❌        | false                    |
 
 <h3><strong>Examples</strong></h3>
 <ol>
