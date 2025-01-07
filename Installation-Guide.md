@@ -83,3 +83,6 @@ You can run **aw-sync-agent** in one of the following ways:
 1. Open Grafana in your browser.
 2. Add Prometheus as a data source.
 3. Import the pre-built dashboards (available [here](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-center/grafana/dashboards)) to visualize ActivityWatch data.
+
+> [!Warning]
+> Querying an entire year or upper in Grafana is a very heavy operation and will likely take some time to load.
