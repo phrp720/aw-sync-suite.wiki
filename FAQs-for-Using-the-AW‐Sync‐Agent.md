@@ -1,5 +1,3 @@
-### FAQs for Using the AW-Sync-Agent  
-
 #### **1. How can I run a single sync operation?**  
 To perform a single sync operation and then stop the agent, use the `-immediate` flag. This will execute the sync process immediately and terminate afterward.  
 
