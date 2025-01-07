@@ -8,7 +8,7 @@ The table below details all configurable settings, their purpose, and their defa
 <ol>
 <li><strong>Command-Line Flags</strong>: Highest priority, overrides all other settings.</li>
 <li><strong>Environment Variables</strong>: Override settings in the configuration file.</li>
-<li><strong>Configuration File</strong> (<code inline="">aw-sync-agent.yaml</code>): Base settings, used if no overrides are provided.</li>
+<li><strong>Configuration File</strong> (<code inline="">aw-sync-agent.yaml</code>): Base settings, used if no overrides are provided and for filters.</li>
 </ol>
 <h3><strong>Configurable Settings</strong></h3>
 
