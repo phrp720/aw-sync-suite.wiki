@@ -1,4 +1,6 @@
-This service is designed to periodically sync data from ActivityWatch using the RestAPI, processing each bucket in series to ensure data integrity and handling errors effectively. Below are the key functionalities:
+This service is designed to periodically synchronize data from ActivityWatch via its REST API. It processes each bucket sequentially to ensure data integrity and robust error handling. After retrieving the data, the service applies filters, categorizes the results, and finally pushes the aggregated data to Prometheus using the Write API.
+
+ Below are the key functionalities:
 
 #### **1. Retrieve All Buckets**
 - The service calls the `GET /api/0/buckets/` endpoint to retrieve all available buckets.
