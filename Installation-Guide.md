@@ -17,7 +17,7 @@ If you downloaded **Aw-Sync-Suite** or **Aw-Sync-Center**:
    ```
 2. Start the cloud components (Prometheus and Grafana) using Docker Compose:
    ```bash
-   docker-compose -f docker-compose-default.yaml up
+   docker-compose -f docker-compose-default.yaml up -d
    ```
 
 This command launches all necessary services for centralized data collection and visualization.
@@ -41,39 +41,48 @@ If you downloaded **Aw-Sync-Suite** or **Windows/Linux Agent**, follow these ste
 > [!Tip]
 > Before starting the agent you can run the agent with the flag `-testConfig` to see your agent configurations, filters, and categories.
 
-### Run the Agent
-You can run **aw-sync-agent** in one of the following ways:
+### Run the Agent  
+You can run **aw-sync-agent** in one of the following ways:  
 
-1. **As an Executable**
-    - Run the executable directly. The terminal needs to remain open:
-        - Windows:
-          ```cmd
-          .\aw-sync-agent.exe
-          ```
-        - Linux/macOS:
-          ```bash
-          ./aw-sync-agent
-          ```
+#### **1. Standalone Mode**  
+Run the executable directly. Note that the terminal must remain open during the operation:  
 
-2. **As a System Service**
-    - Run the agent as a background service.
-    - **Important**:
-        - On **Windows**, you must open the terminal as an administrator to create the service successfully:
-          ```cmd
-          .\aw-sync-agent.exe -service
-          ```
-        - On **Linux**, use the following command:
-          ```bash
-          ./aw-sync-agent -service
-          ```
+- **Windows:**  
+  ```cmd  
+  .\aw-sync-agent.exe  
+  ```  
+- **Linux/macOS:**  
+  ```bash  
+  ./aw-sync-agent  
+  ```  
 
-3. **As a Docker Container**
-    - Use Docker to run the agent in a container:
-      ```bash
-      docker run -v /path/to/aw-sync-agent.yaml:/opt/aw-sync-agent.yaml phrp5/aw-sync-agent:latest
-      ```
+#### **2. System Service Mode**  
+Run the agent as a background service for continuous syncing.  
+
+- **Windows:**  
+  - Open the terminal as an administrator before creating the service and run:  
+    ```cmd  
+    .\aw-sync-agent.exe -service  
+    ```  
+- **Linux:**  
+  - Create a service by running:  
+    ```bash  
+    ./aw-sync-agent -service  
+    ```  
+
+#### **3. Dockerized Mode**  
+Use Docker to containerize and run the agent:  
+```bash  
+docker run -d \
+  --name aw-sync-agent \
+  --restart unless-stopped \
+  --network host \
+  -e ACTIVITY_WATCH_URL=<Your_ActivityWatch_Url> \
+  -e PROMETHEUS_URL=<Your_Prometheus_Url> \
+  phrp5/aw-sync-agent:latest
+```  
 > [!Important]  
-> Replace `/path/to/aw-sync-agent.yaml` with the actual path to your configuration file.
+> If you intend to use the `aw-sync-agent.yaml` for the Docker configuration, be sure to replace the existing file located at `/opt/aw-sync-agent.yaml` with your own configuration file.
 
 > [!Tip]
 > - Find the latest Docker images [here](https://hub.docker.com/r/phrp5/aw-sync-agent/tags).
@@ -85,7 +94,9 @@ You can run **aw-sync-agent** in one of the following ways:
 
 1. Open Grafana in your browser.
 2. Add Prometheus as a data source.
-3. Import the pre-built dashboard (available [here](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-center/grafana/dashboards)) to visualize ActivityWatch data.
+3. Import the pre-built dashboard (available [here](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-center/grafana/dashboards)) to start visualize the ActivityWatch data.
 
 > [!Warning]
 > Querying an entire year or more in Grafana is a very heavy operation and will likely take some time to load.
+
+Now you're all set! You can efficiently monitor multiple ActivityWatch instances and visualize your data in Grafana. Enjoy exploring your activity data and leveraging insights to enhance your productivity!
