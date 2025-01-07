@@ -30,13 +30,13 @@ The table below details all configurable settings, their purpose, and their defa
 <ol>
 <li>
 <p><strong>Using Command-Line Flags</strong>:</p>
-<pre><code class="language-bash">./aw-sync-agent -awUrl=http://localhost:5600 -prometheusUrl=http://prometheus.local -cron="*/5 * * * *"
+<pre><code class="language-bash">./aw-sync-agent -awUrl=http://localhost:5600 -prometheusUrl=http://prometheus.cloud -cron="*/5 * * * *"
 </code></pre>
 </li>
 <li>
 <p><strong>Using Environment Variables</strong>:</p>
 <pre><code class="language-bash">export ACTIVITY_WATCH_URL=http://localhost:5600
-export PROMETHEUS_URL=http://prometheus.local/api/v1/write
+export PROMETHEUS_URL=http://prometheus.cloud
 export CRON="*/5 * * * *"
 ./aw-sync-agent
 </code></pre>
@@ -44,7 +44,7 @@ export CRON="*/5 * * * *"
 <li>
 <p><strong>Using the Configuration File (<code inline="">aw-sync-agent.yaml</code>)</strong>:</p>
 <pre><code class="language-yaml">awUrl: "http://localhost:5600"
-prometheusUrl: "http://prometheus.local/api/v1/write"
+prometheusUrl: "http://prometheus.cloud"
 cron: "*/5 * * * *"
 excludedWatchers:
   - "aw-watcher-afk"
