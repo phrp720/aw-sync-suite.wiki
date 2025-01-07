@@ -38,6 +38,9 @@ If you downloaded **Aw-Sync-Suite** or **Windows/Linux Agent**, follow these ste
     - Specify the Prometheus and ActivityWatch endpoints.
     - Adjust other [settings](https://github.com/phrp720/aw-sync-suite/wiki/Agent-Configuration) and [filters](https://github.com/phrp720/aw-sync-suite/wiki/Data-Filtering) if needed.
 
+> [!Tip]
+> Before starting the agent you can run the agent with the flag `-testConfig` to see your agent configurations, filters, and categories.
+
 ### Run the Agent
 You can run **aw-sync-agent** in one of the following ways:
 
@@ -55,7 +58,7 @@ You can run **aw-sync-agent** in one of the following ways:
 2. **As a System Service**
     - Run the agent as a background service.
     - **Important**:
-        - On **Windows**, you must run the terminal as an administrator to create the service successfully:
+        - On **Windows**, you must open the terminal as an administrator to create the service successfully:
           ```cmd
           .\aw-sync-agent.exe -service
           ```
@@ -82,7 +85,7 @@ You can run **aw-sync-agent** in one of the following ways:
 
 1. Open Grafana in your browser.
 2. Add Prometheus as a data source.
-3. Import the pre-built dashboards (available [here](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-center/grafana/dashboards)) to visualize ActivityWatch data.
+3. Import the pre-built dashboard (available [here](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-center/grafana/dashboards)) to visualize ActivityWatch data.
 
 > [!Warning]
-> Querying an entire year or upper in Grafana is a very heavy operation and will likely take some time to load.
+> Querying an entire year or more in Grafana is a very heavy operation and will likely take some time to load.
