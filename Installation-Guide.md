@@ -88,6 +88,7 @@ docker run -d \
 > - Find the latest Docker images [here](https://hub.docker.com/r/phrp5/aw-sync-agent/tags).
 > - Example Docker Compose setups are available [here](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-agent/examples).
 > - For detailed configuration options, check [this guide](https://github.com/phrp720/aw-sync-suite/wiki/Agent-Configuration).
+> - For detailed plugins options, check [this guide](https://github.com/phrp720/aw-sync-suite/wiki/Agent-Plugins)
 
 
 ## Visualize in Grafana
