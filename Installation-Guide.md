@@ -34,9 +34,9 @@ If you downloaded **Aw-Sync-Suite** or **Windows/Linux Agent**, follow these ste
     - **Aw-Sync-Suite**: `aw-sync-suite/aw-sync-agent/windows` or `aw-sync-suite/aw-sync-agent/linux`
     - **Windows Agent**: `aw-sync-agent-{version}-windows-86_64/windows`
     - **Linux Agent**: `aw-sync-agent-{version}-linux-86_64/linux`
-2. Open and configure the `aw-sync-agent.yaml` file:
+2. Open and configure the `aw-sync-settings.yaml` file located in `config` folder:
     - Specify the Prometheus and ActivityWatch endpoints.
-    - Adjust other [settings](https://github.com/phrp720/aw-sync-suite/wiki/Agent-Configuration) and [filters](https://github.com/phrp720/aw-sync-suite/wiki/Data-Filtering) if needed.
+    - Adjust other [settings](https://github.com/phrp720/aw-sync-suite/wiki/Agent-Configuration) and [plugins](https://github.com/phrp720/aw-sync-suite-plugins) if needed.
 
 > [!Tip]
 > Before starting the agent you can run the agent with the flag `-testConfig` to see your agent configurations, filters, and categories.
@@ -82,7 +82,7 @@ docker run -d \
   phrp5/aw-sync-agent:latest
 ```  
 > [!Important]  
-> If you intend to use the `aw-sync-agent.yaml` for the Docker configuration, be sure to replace the existing file located at `/opt/aw-sync-agent.yaml` with your own configuration file.
+> If you intend to use the `aw-sync-settings.yaml` for the Docker configuration, be sure to replace the existing file located at `/opt/config/aw-sync-settings.yaml` with your own configuration file.
 
 > [!Tip]
 > - Find the latest Docker images [here](https://hub.docker.com/r/phrp5/aw-sync-agent/tags).
