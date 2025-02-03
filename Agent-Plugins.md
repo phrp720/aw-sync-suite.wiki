@@ -1,6 +1,6 @@
 [Plugins](https://github.com/phrp720/aw-sync-suite-plugins) extend the functionality of the  [Agent](https://github.com/phrp720/aw-sync-suite/tree/master/aw-sync-agent), enhancing its capabilities during the aggregation stage. These plugins are written in Go and are executed dynamically by the agent.
 
-## ⚙️ How It Works
+## Workflow
 
 When the `aw-sync-agent` starts, it initializes the chosen plugins specified in the configuration. The workflow is as follows:
 
@@ -19,7 +19,7 @@ When the `aw-sync-agent` starts, it initializes the chosen plugins specified in 
 4. **Data Push to Prometheus**:
    - The final processed data is then securely pushed to the Prometheus database using the remote-write feature.
  
-### flow:
+### flow-diagram:
 <div align="center">
 
 ![plugins-flow](https://github.com/user-attachments/assets/2fe83a08-5cc3-46c9-9958-4f8f8d30ca2e)
