@@ -29,7 +29,8 @@ When the `aw-sync-agent` starts, it initializes the chosen plugins specified in 
 ### flow-diagram
 <div align="center">
 
-![plugins-flow](https://github.com/user-attachments/assets/2fe83a08-5cc3-46c9-9958-4f8f8d30ca2e)
+![flow-diagram](https://github.com/user-attachments/assets/3dfd4b78-7406-4946-b154-47bddd327370)
+
 
 </div> 
 
